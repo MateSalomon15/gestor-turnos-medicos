@@ -1,16 +1,55 @@
-# React + Vite
+# Gestor de Turnos Médicos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔗 Demo: https://gestor-turnos-medicos.vercel.app/
 
-Currently, two official plugins are available:
+Aplicación web para la gestión de turnos médicos desarrollada como proyecto frontend para portfolio.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Permite crear, visualizar y administrar turnos de manera clara y ordenada, priorizando una buena experiencia de usuario y una lógica simple.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Funcionalidades
 
-## Expanding the ESLint configuration
+- Crear nuevos turnos (paciente, médico, fecha y hora)
+- Selección de médico mediante lista desplegable
+- Cambio de estado del turno:
+  - Pendiente
+  - Confirmado
+  - Cancelado
+- Eliminación de turnos con confirmación
+- Filtros por estado
+- Contador visual de turnos por estado
+- Persistencia de datos usando `localStorage`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tecnologías utilizadas
+
+- React (Hooks: useState, useEffect)
+- Vite
+- Tailwind CSS
+- JavaScript (ES6+)
+
+---
+
+## Enfoque del proyecto
+
+El objetivo fue desarrollar un MVP funcional y claro, simulando un sistema real de gestión de turnos, sin complejidad innecesaria.
+
+La aplicación puede adaptarse fácilmente a otros contextos como reservas en peluquerías, gimnasios, clases particulares o cualquier sistema simple de turnos.
+
+---
+
+## 📦 Posibles mejoras futuras
+
+- Conexión con un backend real
+- Autenticación de usuarios
+- Gestión dinámica de médicos
+- Validaciones avanzadas
+- Calendario visual
+
+---
+
+## Autor
+
+Desarrollado por Mateo Salomon como parte de su portfolio frontend.
